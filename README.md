@@ -41,4 +41,4 @@ of curcumin on gene expression.
 | `Results/` | DESeq2 and GO result tables |
 
 ## Author
-**Ali Nawar**, MSc student in Marine Biotechnology
+**Ali Nawar**
